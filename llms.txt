@@ -8,3 +8,6 @@ Can we measure an entire clock before the data arrive and still reproduce an ada
 - references/README.md separates prior results from this contribution.
 - learning/README.md maps 30 milestones from Watrous to the proof.
 - verification/README.md explains the checks. The check reconstructs every signed harmonic from actual measurement probabilities through eleven clocks.
+
+Exact phase slots after loss — science/signed-loss.md
+With N flagged calls of survival 1/2 and ⌊√N⌋ later adaptive slots, the minimum absolute weight tends to √e, even with coherent storage.
