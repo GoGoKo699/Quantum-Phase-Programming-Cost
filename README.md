@@ -19,6 +19,14 @@ The weighted average gives exact statistics for an arbitrary input, including an
 
 Run `python3 verification/check.py` from the repository root. The check reconstructs every signed harmonic from actual measurement probabilities through eleven clocks. See [verification](verification/README.md) for requirements.
 
+## Exact phase slots after loss
+
+With N flagged calls of survival 1/2 and ⌊√N⌋ later adaptive slots, the minimum absolute weight tends to √e, even with coherent storage.
+
+The highest harmonic tests signed simulation and the offset grid restores the lower modes. See also [Lossy-Phase-Conversion](https://github.com/GoGoKo699/Lossy-Phase-Conversion). A Dicke weight tag resolves loss counts without giving the receiver erased strings.
+
+[Result and argument](science/signed-loss.md) · [Reproducible checks](verification/check_signed_loss.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -45,3 +45,9 @@ The first 10 steps develop the background. The remaining 20 connect the proof to
 | M30 | What does optimality buy? | Compare coherent storage, score range and repetitions. | [Proof](../science/offsets.md) |
 
 Compare the [literature](../references/README.md) with the [finite checks](../verification/README.md).
+
+## Exact phase slots after loss
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2–2.3 alongside the existing milestones. Feed a matrix unit across all slots and compare the surviving highest harmonic to the cost of the signed grid. Why must the same offset apply to the entire experiment?
+
+[Work through the argument](../science/signed-loss.md).
