@@ -1,0 +1,24 @@
+# Programming phase gates from clock qubits
+
+Can we measure an entire clock before the data arrive and still reproduce an adaptive quantum experiment? **Yes, if the experiment can be repeated and its outcomes given signed weights.** This achieves the best possible total absolute weight even among processors that keep the clock coherent.
+
+The program consists of N identical equatorial qubits with unknown phase θ. Each target gate multiplies the excited amplitude by exp(iθ). A single phase measurement and one random offset supply the same replacement angle for every slot. The optimal cost for M slots is the reciprocal overlap of the square roots of a fair binomial distribution and its M-step shift.
+
+| Slots | Minimum absolute weight |
+|---|---|
+| One from one clock | 2 |
+| M divided by √N tends to a fixed c | Tends to exp(c²/2) |
+| M = N | 2ᴺ |
+| M greater than N | Impossible |
+
+The weighted average gives exact statistics for an arbitrary input, including an entangled input. Individual runs implement ordinary gates at estimated angles. Large weights can make repetitions expensive.
+
+## Read and reproduce
+
+[Model and theorem](science/results.md) · [One phase estimate for every slot](science/offsets.md) · [Related work](references/README.md) · [30 milestones](learning/README.md) · [Reading guide](llms.txt)
+
+Run `python3 verification/check.py` from the repository root. The check reconstructs every signed harmonic from actual measurement probabilities through eleven clocks. See [verification](verification/README.md) for requirements.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

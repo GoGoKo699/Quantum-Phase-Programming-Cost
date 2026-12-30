@@ -1,0 +1,10 @@
+# Programming phase gates from clock qubits
+
+Can we measure an entire clock before the data arrive and still reproduce an adaptive quantum experiment? **Yes, if the experiment can be repeated and its outcomes given signed weights.** This achieves the best possible total absolute weight even among processors that keep the clock coherent.
+
+- README.md gives the physical question and scope.
+- science/results.md specifies the experiment and theorem.
+- science/offsets.md covers one phase estimate for every slot.
+- references/README.md separates prior results from this contribution.
+- learning/README.md maps 30 milestones from Watrous to the proof.
+- verification/README.md explains the checks. The check reconstructs every signed harmonic from actual measurement probabilities through eleven clocks.
