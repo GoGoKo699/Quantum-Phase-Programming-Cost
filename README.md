@@ -13,6 +13,10 @@ The program consists of N identical equatorial qubits with unknown phase θ. Eac
 
 The weighted average gives exact statistics for an arbitrary input, including an entangled input. Individual runs implement ordinary gates at estimated angles. Large weights can make repetitions expensive.
 
+## [The cost of simulating rotor parity](science/rotor-parity.md)
+
+With r³ visits at 1/(2r²) turns, the logarithm of the exact signed cost grows as r³. A final parity test detects more coherence than the disjoint-loop test. The [joint analysis](science/rotor-parity.md) connects this model with [Quantum-Rotor-Memory](https://github.com/GoGoKo699/Quantum-Rotor-Memory).
+
 ## Read and reproduce
 
 [Model and theorem](science/results.md) · [One phase estimate for every slot](science/offsets.md) · [Related work](references/README.md) · [30 milestones](learning/README.md) · [Reading guide](llms.txt)

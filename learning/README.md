@@ -51,3 +51,7 @@ Compare the [literature](../references/README.md) with the [finite checks](../ve
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2–2.3 alongside the existing milestones. Feed a matrix unit across all slots and compare the surviving highest harmonic to the cost of the signed grid. Why must the same offset apply to the entire experiment?
 
 [Work through the argument](../science/signed-loss.md).
+
+## Applying the final milestone to [the cost of simulating rotor parity](../science/rotor-parity.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 6](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf) (Cambridge, 2018) for separable states and bipartite entanglement. Bound the off-diagonal witness on a product branch and verify that unsuccessful histories cancel in the signed expansion. Compare your calculation with the [finite check](../verification/check_rotor_parity.py).
