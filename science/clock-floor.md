@@ -18,7 +18,7 @@ For the actual channel Λ at angle θ let y(θ) be the 1,0 entry of the output o
 
 ```math
 E\ \ge\ \tfrac12\sup_\theta|e^{i\theta}-y(\theta)|
-\ \ge\ \tfrac12(1-\operatorname{Re}\widehat y_1).
+\ \ge\ \tfrac12(1-\mathrm{Re}\,\widehat y_1).
 ```
 
 Here the hat extracts the coefficient of exp(iθ) by uniform integration. For a mixture of phase rotations the first bound is an equality. The difference map removes the diagonal and multiplies the two coherences by conjugate factors. Diagonal removal is half the difference of identity and conjugation by Z, with diamond norm one. An output rotation supplies the phase of the multiplier.
@@ -39,7 +39,7 @@ a_j=\sum_{k=0}^{N-1}\sqrt{p_kp_{k+1}}\,
 The columns vₖ are orthonormal because the effects sum to identity. The coefficient for this seed is the sum of cⱼaⱼ. Choose unit phases zⱼ so that zⱼaⱼ = |aⱼ|. Let D act by zⱼ on block j and put uₖ = Dᵏvₖ. Expanding squared distances gives
 
 ```math
-B-\operatorname{Re}\widehat y_{1,\mathrm{seed}}
+B-\mathrm{Re}\,\widehat y_{1,\mathrm{seed}}
 \ \ge\ B-\sum_j |a_j|
 =\tfrac12\sum_{k=0}^{N-1}\sqrt{p_k p_{k+1}}\,
 \|u_{k+1}-u_k\|^2 .
