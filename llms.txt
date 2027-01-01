@@ -11,3 +11,6 @@ Can we measure an entire clock before the data arrive and still reproduce an ada
 
 Exact phase slots after loss — science/signed-loss.md
 With N flagged calls of survival 1/2 and ⌊√N⌋ later adaptive slots, the minimum absolute weight tends to √e, even with coherent storage.
+
+One physical gate with M classical messages — science/clock-floor.md
+The exact unrestricted clock error requires N+2 labels without sharing or N+1 with a fair hidden bit. Here M counts messages, while the signed theorem uses M for the number of requested slots. Run python3 verification/check_clock_floor.py.
