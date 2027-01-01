@@ -6,7 +6,7 @@ For the [binomial clock](results.md) define
 
 ```math
 p_k=2^{-N}\binom Nk,\qquad
-B=\sum_{k=0}^{N-1}\sqrt{p_k p_{k+1}},\qquad
+B=\sum\nolimits_{k=0}^{N-1}\sqrt{p_k p_{k+1}},\qquad
 E_0=\frac{1-B}{2}.
 ```
 
@@ -31,8 +31,8 @@ On the symmetric clock span with charge basis k = 0 through N, fix one seed. Com
 
 ```math
 v_{jk}=\sqrt{F_j}|k\rangle,\qquad
-v_k=\bigoplus_j v_{jk},\qquad
-a_j=\sum_{k=0}^{N-1}\sqrt{p_kp_{k+1}}\,
+v_k=\bigoplus\nolimits_j v_{jk},\qquad
+a_j=\sum\nolimits_{k=0}^{N-1}\sqrt{p_kp_{k+1}}\,
 \langle v_{jk},v_{j,k+1}\rangle .
 ```
 
@@ -40,8 +40,8 @@ The columns vₖ are orthonormal because the effects sum to identity. The coeffi
 
 ```math
 B-\mathrm{Re}\,\widehat y_{1,\mathrm{seed}}
-\ \ge\ B-\sum_j |a_j|
-=\tfrac12\sum_{k=0}^{N-1}\sqrt{p_k p_{k+1}}\,
+\ \ge\ B-\sum\nolimits_j |a_j|
+=\tfrac12\sum\nolimits_{k=0}^{N-1}\sqrt{p_k p_{k+1}}\,
 \|u_{k+1}-u_k\|^2 .
 ```
 
