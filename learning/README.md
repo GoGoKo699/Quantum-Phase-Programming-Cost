@@ -55,3 +55,9 @@ Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwater
 ## Applying the final milestone to [the cost of simulating rotor parity](../science/rotor-parity.md)
 
 Use John Watrous, [*The Theory of Quantum Information*, chapter 6](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf) (Cambridge, 2018) for separable states and bipartite entanglement. Bound the off-diagonal witness on a product branch and verify that unsuccessful histories cancel in the signed expansion. Compare your calculation with the [finite check](../verification/check_rotor_parity.py).
+
+## Applying the first harmonic to a single physical gate
+
+Return to M08–M10 and M19–M20 using John Watrous, *The Theory of Quantum Information* (Cambridge, 2018). Use [§§2.2–2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) to write the coherence produced by each possible classical message. Use [§3.3, Proposition 3.44](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) to bound the image of the first shifted diagonal of the clock, including an external reference.
+
+For [one physical output](../science/clock-floor.md), try the smallest complete Fourier grid. Which pair of charges contributes the unwanted frequency? Check why a shared shift cancels that term when channels are averaged, then use the [Bell-pair calculation](../verification/check_clock_floor.py) to see what changes if the user learns the shift.

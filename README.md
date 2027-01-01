@@ -31,6 +31,14 @@ The highest harmonic tests signed simulation and the offset grid restores the lo
 
 [Result and argument](science/signed-loss.md) · [Reproducible checks](verification/check_signed_loss.py)
 
+## One physical gate with a limited message
+
+For one later data qubit, let M count classical messages from the clock holder to the processor. Every run produces an output with no signed weights. The best unrestricted worst-case half-diamond error is half of one minus the overlap of the square roots of the binomial law and its one-step shift. **N+2 messages** attain it without a shared seed and **N+1** with one hidden fair bit. Both counts are minimal. For N = 1 and two messages, the bit cuts the error from 1/2 to 1/4.
+
+The equality case forces a regular phase grid at N+1 messages. Two offset grids cancel its extra frequency. [Collective-Phase-Programming](https://github.com/GoGoKo699/Collective-Phase-Programming) uses interpolation and a bound on orthogonal columns to show that matching the leading error 1/(4N) needs exactly the regime M/√N tending to infinity.
+
+[Finite threshold and proof](science/clock-floor.md) · [Finite check](verification/check_clock_floor.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
